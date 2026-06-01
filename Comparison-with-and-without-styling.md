@@ -1,23 +1,3 @@
-### Usage of CSS-Snippets
-
-In the current implementation, the inline code may appear somewhat smaller than surrounding text. The reason the blocks appear smaller is that the internal scale used inline is different than the scale used for codeblocks. However, using CSS snippets, it can be partially adjusted to fit the user's font and line spacing. ([CSS snippets are described here](https://obsidian.md/help/snippets), but better managed via plugins such as [SnipDock](https://community.obsidian.md/plugins/snipdock).)
-
-CSS such as this:
-
-```css
-.scratchblocks-inline-rendered svg {
-  display:inline-block;
-  height:45px; /* Adjust this to your desired overall height */
-  margin-top: -15px; /* Adjust to pull text back into the line spacing */
-  margin-bottom: -15px; /* top and bottom */*
-  vertical-align: middle; /* makes it even */
-}
-```
-
-Note that this is only a workaround, and nested text may still be smaller than desired because of necessary padding inserted by scratchblocks itself. 
-
-### Comparison
-
 |Type|Without Styling | With Styling |
 |-----|------|---|
 |Simple inline| Turns scratchblocks that are small relative to the main text<br><br><img width="501" height="46" alt="image" src="https://github.com/user-attachments/assets/08238991-3a9d-4616-b61f-b126014a964b" /> | More readable blocks<br><br><img width="671" height="46" alt="image" src="https://github.com/user-attachments/assets/a80e4024-cd02-406f-bc08-fc7c316f8812" />|
