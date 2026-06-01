@@ -1,5 +1,3 @@
-## How to improve the readability with Inline Code
-
 ### Usage of CSS-Snippets
 
 In the current implementation, the inline code may appear somewhat smaller than surrounding text. The reason the blocks appear smaller is that the internal scale used inline is different than the scale used for codeblocks. However, using CSS snippets, it can be partially adjusted to fit the user's font and line spacing. ([CSS snippets are described here](https://obsidian.md/help/snippets), but better managed via plugins such as [SnipDock](https://community.obsidian.md/plugins/snipdock).)
