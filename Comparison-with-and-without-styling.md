@@ -8,11 +8,26 @@ Which is better may depend on the context.
 
 <details>
 
-<summary>Code of last table line</summary>
+<summary>CSS used to adjust inline scratchblocks</summary>
 
-This code shows the effect on line height and font size in a paragraph.
-
+```css
+.scratchblocks-inline-rendered svg {
+  display:inline-block;
+  height:45px; /* Adjust this to your desired overall height */
+  margin-top: -15px; /* Adjust to pull text back into the line spacing */
+  margin-bottom: -15px; /* top and bottom */*
+  vertical-align: middle; /* makes it even */
+}
 ```
+
+</details>
+<details>
+
+<summary>Mardkown for testing</summary>
+
+The following markdown is useful for testing the effect of the CSS on line height and font size in a paragraph.
+
+```markdown
 Level 1 `sb not <>` with lots of extra text and stuff to get onto next line. Level 2 `sb not <not <>>` with lots of extra text and stuff to get onto next line. Level 3 `sb not <not <not <>>>` with lots of extra text and stuff to get onto next line. Level 4 `sb not <not <not <not <>>>>` with lots of extra text and stuff to get onto next line. Level 5 `sb not <not <not < not < not <> > > > >` with lots of extra text and stuff to get onto next line. Level 6 `sb not <not <not < not < not < not <> > > > > >` with lots of extra text and stuff to get onto next line. Level 7 `sb not <not <not < not < not < not < not <> > > > > > >` with lots of extra text and stuff to get onto next line. 
 Level 8 `sb not <not <not < not < not < not < not < not <> > > > > > > >` with lots of extra text and stuff to get onto next line. Level 9 `sb not <not <not < not < not < not < not < not <not <>> > > > > > > >` with lots of extra text and stuff to get onto next line.  Level 10 `sb not <not <not < not < not < not < not < not <not <not <>>> > > > > > > >` with lots of extra text and stuff to get onto next line. Level 11 `sb not <not <not < not < not < not < not < not <not <not <not <>>>> > > > > > > >` with lots of extra text and stuff to get onto next line. Level 12 `sb not <not <not < not < not < not < not < not <not <not <not <not <>>>>> > > > > > > >` with lots of extra text and stuff to get onto next line.
 ```
