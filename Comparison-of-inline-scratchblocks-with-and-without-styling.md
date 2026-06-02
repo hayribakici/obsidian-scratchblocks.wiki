@@ -1,18 +1,15 @@
-[CSS snippets](https://obsidian.md/help/snippets) can be used to improve the styling of scratchblocks code. Applicability depends on the context.
-
-Adjust inline scratchblocks with the css such as (note, that adjustments are likely needed to fit individual situations):
+[CSS snippets](https://obsidian.md/help/snippets) can be used to improve the styling of inline scratchblocks. Results with and without the following CSS are shown in the table below (individual results will depend on the vault theme and context):
 
 ```css
 .scratchblocks-inline-rendered svg {
   display:inline-block;
-  height:45px;               /* Adjust this to your desired overall height */
-  margin-top: -15px;         /* Adjust to pull text back into the line spacing */
+  height:45px;               /* Set this to your desired overall height */
+  margin-top: -15px;         /* Set this to pull text back into the line spacing */
   margin-bottom: -15px;      /* top and bottom */
   vertical-align: middle;    /* makes it even */
   width: auto;               /* necessary as well */
 }
 ```
-
 
 |Type|Without Styling | With Styling |
 |-----|------|---|
