@@ -1,6 +1,28 @@
-Follow this guide to add support for another language.
+Follow these steps to add support for another language.
 
-1. Fork & clone the repository
-2. Add another folder (e.g. `it`) inside `src/i18n/` and add your language by creating an `index.ts` file (e.g. `src/i18n/it/index.ts`).
+1. Fork and clone the repository.
 
-Copy the contents of [`i18n/en/index.ts`]() and and add your translation accordingly.
+2. Copy the English translation folder.
+
+   For example, to add Italian:
+
+```
+src/i18n/generated/en/
+```
+
+copy it to: `src/i18n/generated/it/` and write into `src/i18n/generated/it/index.ts`:
+
+```ts
+import type { Translation } from "../i18n-types";
+
+const it: Translation = {
+  // ...
+};
+
+export default it;
+```
+
+3. Run `npm run typesafe-i18n`
+
+4. Open a pull request.
+
